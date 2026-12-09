@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Parmeshwar Kumar Mahto is an MCA candidate and aspiring software engineer interested in Python, data analysis, machine learning, and AI."
+    />
+    <meta name="theme-color" content="#fff8ef" />
+    <title>Parmeshwar Kumar Mahto — Aspiring Software Engineer</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      document.documentElement.classList.add("intro-enabled");
+      if ("scrollRestoration" in history) {
+        document.documentElement.dataset.previousScrollRestoration = history.scrollRestoration;
+        history.scrollRestoration = "manual";
+      }
+    </script>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.159.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.159.0/examples/jsm/"
+        }
+      }
+    </script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="welcome-screen" id="welcome-screen" role="dialog" aria-modal="true" aria-labelledby="welcome-heading">
+      <div class="welcome-card">
+        <span class="welcome-mark" aria-hidden="true"><span class="mark-initials">P<span>K</span>M</span></span>
+        <p class="welcome-label">A SMALL HELLO FROM PARMESHWAR KUMAR MAHTO</p>
+        <h1 class="welcome-greeting" id="welcome-greeting" aria-hidden="true">Namaste</h1>
+        <p class="welcome-copy">Welcome to my portfolio — I'm glad you're here.</p>
+        <p class="sr-only" id="welcome-heading">Welcome to Parmeshwar Kumar Mahto's portfolio</p>
+        <span class="welcome-progress" aria-hidden="true"><span></span></span>
+        <button class="welcome-skip" id="welcome-skip" type="button">Skip intro <span aria-hidden="true">↗</span></button>
+      </div>
+    </div>
+    <aside class="sidebar" id="sidebar" aria-label="Portfolio navigation">
+      <button class="icon-button sidebar-close" id="close-menu" aria-label="Close menu">×</button>
+      <button class="sidebar-collapse" id="toggle-sidebar" type="button" aria-label="Collapse side panel" aria-expanded="true" title="Collapse side panel">‹</button>
+      <a class="brand" href="#home" aria-label="Parmeshwar Kumar Mahto, home">
+        <span class="brand-mark"><span class="mark-initials">P<span>K</span>M</span></span>
+        <span class="brand-copy">
+          <strong>Parmeshwar Mahto</strong>
+          <small>ASPIRING SOFTWARE ENGINEER</small>
+        </span>
+      </a>
+
+      <div class="profile-note">
+        <span class="availability"><i></i> MCA CANDIDATE · 2025—27</span>
+        <p>Practical software.<br />Curious by nature.</p>
+        <span class="location">⌖ &nbsp;Ranchi, Jharkhand</span>
+      </div>
+
+      <nav class="side-nav" aria-label="Main sections">
+        <a class="nav-link active" href="#home"><span class="nav-icon">⌂</span><span>About</span><code>intro</code></a>
+        <a class="nav-link" href="#journal"><span class="nav-icon">▤</span><span>Interests</span><code>explore</code></a>
+        <a class="nav-link" href="#skills"><span class="nav-icon">⌘</span><span>Skills</span><code>stack</code></a>
+        <a class="nav-link" href="#projects"><span class="nav-icon">▧</span><span>Projects</span><code>build</code></a>
+        <a class="nav-link" href="#education"><span class="nav-icon">◷</span><span>Journey</span><code>learn</code></a>
+        <a class="nav-link" href="#contact"><span class="nav-icon">↗</span><span>Contact</span><code>hello</code></a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="social-links">
+          <a class="social-link" href="https://www.linkedin.com/in/parmeshwar-kumar-mahto-3a00093b8/" aria-label="Parmeshwar on LinkedIn" title="LinkedIn" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7 20.45H3.67V9H7v11.45ZM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0h.01Z" /></svg>
+          </a>
+          <a class="social-link" href="https://github.com/Alan835217" aria-label="Parmeshwar on GitHub" title="GitHub" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 1.7 2.62 1.21 3.26.92.1-.72.39-1.21.71-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.29-2.61 5.24-5.1 5.51.4.35.76 1.03.76 2.08v3.06c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z" /></svg>
+          </a>
+          <a class="social-link" href="mailto:mahtoparmeshwar321@gmail.com" aria-label="Email Parmeshwar" title="Email">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8" /><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </a>
+        </div>
+        <a class="resume-link" href="./Resume_Parmeshwar16.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Parmeshwar's resume in a new tab"><span class="resume-icon">↗</span><span class="resume-text">VIEW RESUME <small>PDF · OPEN IN NEW TAB</small></span></a>
+      </div>
+    </aside>
+
+    <div class="page-shell">
+      <header class="topbar">
+        <button class="icon-button menu-button" id="open-menu" aria-label="Open menu">☰</button>
+        <button class="icon-button search-button" id="open-search" aria-label="Open quick search">⌕</button>
+        <div class="theme-switcher" role="group" aria-label="Choose a color theme">
+          <button class="theme-dot selected" data-theme="sherbet" aria-label="Sherbet theme"></button>
+          <button class="theme-dot" data-theme="midnight" aria-label="Midnight theme"></button>
+          <button class="theme-dot" data-theme="lavender" aria-label="Lavender theme"></button>
+          <button class="theme-dot" data-theme="melon" aria-label="Melon theme"></button>
+          <button class="theme-dot" data-theme="forest" aria-label="Forest theme"></button>
+        </div>
+        <a class="top-status" href="#contact"><i></i><span>RANCHI, JHARKHAND, INDIA</span></a>
+      </header>
+
+      <main>
+        <section class="hero section-wrap" id="home">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> 01 / 06 <span class="eyebrow-dash">—</span> A LITTLE INTRODUCTION</div>
+          <div class="hero-layout">
+            <div class="hero-copy">
+              <p class="handwritten">Hey there, I'm</p>
+              <h1 tabindex="-1">Parmeshwar<br />Kumar Mahto<span class="period">.</span></h1>
+              <p class="hero-subtitle">MCA candidate &amp; aspiring Software Engineer <span>·</span> Python, SQL, data analysis, and practical applications.</p>
+              <div class="hero-actions">
+                <a class="button button-primary" href="#projects"><span>↘</span> EXPLORE MY PROJECTS</a>
+                <button class="button button-quiet" id="wave-button"><span class="wave">👋</span> SAY HELLO <small class="hello-visitor-note">· YOU'RE THE <b id="hello-visitor-ordinal">…</b> VISITOR</small></button>
+              </div>
+              <div class="hero-footnote"><span>SCROLL A LITTLE</span><span class="scroll-line"></span><span>THERE'S MORE ↓</span></div>
+            </div>
+            <div class="hero-art" aria-label="Decorative illustration">
+              <div class="art-sun"></div>
+              <div class="art-orbit orbit-one"></div>
+              <div class="art-orbit orbit-two"></div>
+              <div class="art-card">
+                <span class="art-card-label">CURRENTLY BUILDING</span>
+                <div class="code-window">
+                  <div class="window-dots"><i></i><i></i><i></i><span>curiosity.py</span></div>
+                  <pre><code><em>skills</em> = [<b>"Python"</b>, <b>"SQL"</b>]
+
+<em>if</em> curious:
+  explore(<strong>"ML + AI"</strong>)
+  build(<b>"something useful"</b>)</code></pre>
+                </div>
+                <div class="art-sticker">made<br />with care <span>✳</span></div>
+              </div>
+              <span class="art-spark spark-one">✳</span>
+              <span class="art-spark spark-two">✦</span>
+              <span class="art-caption">learning by<br />building ✳</span>
+            </div>
+          </div>
+          <div class="hero-bottom">
+            <span>BASED IN <b>Ranchi, Jharkhand</b></span>
+            <span>WORKING ON <b>Python · SQL · Data analysis</b></span>
+            <span>TIMEZONE <b>IST · UTC +05:30</b></span>
+          </div>
+        </section>
+
+        <section class="journal section-wrap" id="journal">
+          <div class="section-heading">
+            <div><span class="kicker">WHAT I'M CURIOUS ABOUT</span><h2>Areas I want to explore<span class="period">.</span></h2></div>
+            <div class="section-heading-meta">
+              <span class="section-index">02 / 06</span>
+              <a class="text-link" href="#contact">LET'S CONNECT <span>↗</span></a>
+            </div>
+          </div>
+          <div class="journal-grid">
+            <article class="journal-card"><span class="journal-number">01 / BUILD</span><h3>Practical applications that solve real problems</h3><span class="journal-arrow">↗</span></article>
+            <article class="journal-card"><span class="journal-number">02 / EXPLORE</span><h3>Data analysis, patterns, and clear visual stories</h3><span class="journal-arrow">↗</span></article>
+            <article class="journal-card"><span class="journal-number">03 / LEARN</span><h3>Machine learning and the possibilities of AI</h3><span class="journal-arrow">↗</span></article>
+          </div>
+        </section>
+
+        <section class="now-panel section-wrap" aria-label="Current status">
+          <div class="now-top"><span>◉ &nbsp; PORTFOLIO SNAPSHOT</span><span class="live"><i></i> MCA · BIT MESRA</span></div>
+          <div class="now-grid">
+            <div><small>RIGHT NOW</small><strong>MCA candidate at BIT Mesra</strong></div>
+            <div><small>BUILDING WITH</small><strong>Python · SQL · Streamlit</strong></div>
+            <div><small>DATA TOOLKIT</small><strong>NumPy · Pandas · Seaborn</strong></div>
+            <div><small>EXPLORING</small><strong>Machine learning &amp; AI</strong></div>
+          </div>
+        </section>
+
+        <section class="skills section-wrap" id="skills">
+          <div class="section-heading">
+            <div><span class="kicker">TOOLS OF THE TRADE</span><h2>My kind of toolkit<span class="period">.</span></h2></div>
+            <span class="section-index">03 / 06</span>
+          </div>
+          <div class="skills-layout">
+            <p class="skills-intro">My toolkit is growing through coursework and hands-on projects. I enjoy using code and data to make practical applications.</p>
+            <div class="skill-groups">
+              <div class="skill-group"><span class="skill-emoji">✳</span><div><h3>PROGRAMMING</h3><p>Python · SQL · JavaScript</p></div></div>
+              <div class="skill-group"><span class="skill-emoji">⌘</span><div><h3>LIBRARIES &amp; FRAMEWORKS</h3><p>NumPy · Pandas · Matplotlib · Seaborn · Streamlit · React</p></div></div>
+              <div class="skill-group"><span class="skill-emoji">▤</span><div><h3>DATABASES &amp; TOOLS</h3><p>MySQL · SQLite · GitHub · Vercel · Jupyter · VS Code</p></div></div>
+              <div class="skill-group"><span class="skill-emoji">♡</span><div><h3>CORE COMPETENCIES</h3><p>Data structures &amp; algorithms · OOP · Debugging · API integration · Cloud deployment</p></div></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="projects section-wrap" id="projects">
+          <div class="section-heading">
+            <div><span class="kicker">SELECTED WORK · GITHUB PROJECTS</span><h2>Things I've built<span class="period">.</span></h2></div>
+            <span class="section-index">04 / 06</span>
+          </div>
+          <article class="project-card project-peach">
+            <div class="project-info">
+              <span class="project-label">✳ &nbsp; PROJECT / 01</span>
+              <div class="project-title-line"><h3>Locally</h3></div>
+              <p class="project-type">150+ privacy-focused browser tools · REACT</p>
+              <p class="project-description">A collection of everyday utilities that run on-device, from file converters to text and developer tools. Designed so user data stays in the browser instead of being sent to a server.</p>
+              <div class="tag-list"><span>React</span><span>Vite</span><span>JavaScript</span><span>Client-side</span></div>
+              <div class="project-actions"><a class="project-link" href="https://locally-seven.vercel.app" target="_blank" rel="noopener noreferrer">LIVE DEMO ↗</a><a class="project-link project-source" href="https://github.com/Alan835217/Locally" target="_blank" rel="noopener noreferrer">SOURCE ↗</a></div>
+            </div>
+            <div class="project-visual locally-visual">
+              <div class="project-ui locally-ui">
+                <div class="project-ui-top"><span>LOCALLY / TOOLBOX</span><span>RUNS IN YOUR BROWSER</span></div>
+                <p>Small tools, no fuss.</p>
+                <div class="locally-count"><strong>150<span>+</span></strong><small>useful tools<br />at your fingertips</small></div>
+                <div class="locally-chips"><span>Files</span><span>Images</span><span>Text</span><span>Developer</span></div>
+              </div>
+              <span class="visual-note">private by<br />default ✳</span>
+            </div>
+          </article>
+          <article class="project-card project-lilac">
+            <div class="project-info">
+              <span class="project-label">✳ &nbsp; PROJECT / 02</span>
+              <div class="project-title-line"><h3>Kinetone</h3></div>
+              <p class="project-type">Interactive audio-visual instrument · PWA</p>
+              <p class="project-description">A cross-device music playground that turns keyboard input into sound and reactive visuals. Includes loop recording and offline-friendly PWA support.</p>
+              <div class="tag-list"><span>JavaScript</span><span>Web Audio</span><span>PWA</span><span>Offline</span></div>
+              <div class="project-actions"><a class="project-link" href="https://alan835217.github.io/Kinetone/" target="_blank" rel="noopener noreferrer">LIVE DEMO ↗</a><a class="project-link project-source" href="https://github.com/Alan835217/Kinetone" target="_blank" rel="noopener noreferrer">SOURCE ↗</a></div>
+            </div>
+            <div class="project-visual kinetone-visual">
+              <div class="project-ui kinetone-ui">
+                <div class="project-ui-top"><span>KINETONE / LIVE SESSION</span><span>● AUDIO ON</span></div>
+                <div class="kinetone-orb"><i></i><i></i><i></i><b>♪</b></div>
+                <div class="kinetone-keys"><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span><span>A</span><span>B</span></div>
+                <small>PLAY A NOTE · WATCH IT MOVE</small>
+              </div>
+              <span class="visual-note">sound in<br />motion ✳</span>
+            </div>
+          </article>
+          <article class="project-card project-mint">
+            <div class="project-info">
+              <span class="project-label">✳ &nbsp; PROJECT / 03</span>
+              <div class="project-title-line"><h3>InvoiceForge</h3></div>
+              <p class="project-type">Client-side invoice creation · WEB APP</p>
+              <p class="project-description">Create polished invoices with a live preview, then export to PDF or Excel. Invoice history is stored locally in the browser for a simple, no-account workflow.</p>
+              <div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PDF / Excel</span></div>
+              <div class="project-actions"><a class="project-link" href="https://alan835217.github.io/InvoiceForge/" target="_blank" rel="noopener noreferrer">LIVE DEMO ↗</a><a class="project-link project-source" href="https://github.com/Alan835217/InvoiceForge" target="_blank" rel="noopener noreferrer">SOURCE ↗</a></div>
+            </div>
+            <div class="project-visual invoice-visual">
+              <div class="project-ui invoice-ui">
+                <div class="project-ui-top"><span>INVOICE / #1042</span><span>DRAFT</span></div>
+                <div class="invoice-heading"><span>INVOICE</span><strong>INV-1042</strong></div>
+                <div class="invoice-row"><span>Design services</span><b>₹12,000</b></div>
+                <div class="invoice-row"><span>Development</span><b>₹18,000</b></div>
+                <div class="invoice-total"><span>TOTAL DUE</span><strong>₹30,000</strong></div>
+                <small>PREVIEW · PDF · EXCEL</small>
+              </div>
+              <span class="visual-note">ready to<br />send ✳</span>
+            </div>
+          </article>
+          <article class="project-card project-peach">
+            <div class="project-info">
+              <span class="project-label">✳ &nbsp; PROJECT / 04</span>
+              <div class="project-title-line"><h3>Smart File Toolkit Pro</h3></div>
+              <p class="project-type">PDF, image &amp; OCR toolkit · PYTHON</p>
+              <p class="project-description">A modular Streamlit app for PDF and image processing, batch operations, and multilingual OCR. Also includes file-encryption workflows using AES-256.</p>
+              <div class="tag-list"><span>Python</span><span>Streamlit</span><span>Tesseract OCR</span><span>AES-256</span></div>
+              <div class="project-actions"><a class="project-link" href="https://smart-file-toolkit-pro-x3dzypktswocaj6wckwo7i.streamlit.app/" target="_blank" rel="noopener noreferrer">LIVE DEMO ↗</a><a class="project-link project-source" href="https://github.com/Alan835217/Smart-File-Toolkit-Pro" target="_blank" rel="noopener noreferrer">SOURCE ↗</a></div>
+            </div>
+            <div class="project-visual toolkit-visual">
+              <div class="project-ui toolkit-ui">
+                <div class="project-ui-top"><span>SMART FILE TOOLKIT</span><span>FILE WORKSPACE</span></div>
+                <p>What would you like to work on?</p>
+                <div class="toolkit-tools"><span><b>PDF</b>PDF processing</span><span><b>IMG</b>Image tools</span><span><b>OCR</b>Extract text</span><span><b>🔒</b>Encrypt files</span></div>
+                <small>Batch processing · Multilingual OCR</small>
+              </div>
+              <span class="visual-note">tools for<br />every file ✳</span>
+            </div>
+          </article>
+          <article class="project-card project-lilac">
+            <div class="project-info">
+              <span class="project-label">✳ &nbsp; PROJECT / 05</span>
+              <div class="project-title-line"><h3>Clinica</h3></div>
+              <p class="project-type">Multi-disease ML comparison studio · EDUCATIONAL</p>
+              <p class="project-description">An educational Streamlit project that compares classification models across health datasets. It is a learning prototype only—not a medical device or diagnostic tool.</p>
+              <div class="tag-list"><span>Python</span><span>Scikit-learn</span><span>Streamlit</span><span>Machine Learning</span></div>
+              <div class="project-actions"><a class="project-link" href="https://multi-diseaseprediction-system.streamlit.app/" target="_blank" rel="noopener noreferrer">LIVE DEMO ↗</a><a class="project-link project-source" href="https://github.com/Alan835217/Multi_Disease_Prediction_System" target="_blank" rel="noopener noreferrer">SOURCE ↗</a></div>
+            </div>
+            <div class="project-visual clinica-visual">
+              <div class="project-ui clinica-ui">
+                <div class="project-ui-top"><span>CLINICA / MODEL STUDIO</span><span>EDUCATIONAL</span></div>
+                <p>Compare classification models</p>
+                <div class="clinica-chart"><i></i><i></i><i></i><i></i><i></i></div>
+                <div class="clinica-legend"><span>Model A</span><span>Model B</span><span>Model C</span></div>
+                <small>EXPERIMENTAL RESULTS · NOT FOR DIAGNOSIS</small>
+              </div>
+              <span class="visual-note">learn from<br />the data ✳</span>
+            </div>
+          </article>
+          <article class="project-card project-mint">
+            <div class="project-info">
+              <span class="project-label">✳ &nbsp; PROJECT / 06</span>
+              <div class="project-title-line"><h3>Photo QR Studio</h3></div>
+              <p class="project-type">Styled QR-code generator · WEB APP</p>
+              <p class="project-description">Create customizable QR codes with photo styling, scan checks, and export options. Supports useful formats such as links, contact cards, Wi-Fi, and UPI details.</p>
+              <div class="tag-list"><span>JavaScript</span><span>QR generation</span><span>Image styling</span><span>Web app</span></div>
+              <div class="project-actions"><a class="project-link" href="https://photoqrstudio-fawn.vercel.app/" target="_blank" rel="noopener noreferrer">LIVE DEMO ↗</a><a class="project-link project-source" href="https://github.com/Alan835217/Photo-QR-Studio" target="_blank" rel="noopener noreferrer">SOURCE ↗</a></div>
+            </div>
+            <div class="project-visual qr-visual">
+              <div class="project-ui qr-ui">
+                <div class="project-ui-top"><span>PHOTO QR STUDIO</span><span>READY TO SHARE</span></div>
+                <div class="qr-content">
+                  <div class="qr-code" aria-hidden="true"><i></i><i></i><i></i></div>
+                  <div><strong>Your QR, your style.</strong><small>Link · Contact · Wi-Fi · UPI</small><span class="qr-export">DOWNLOAD PNG ↗</span></div>
+                </div>
+              </div>
+              <span class="visual-note">scan &amp;<br />share ✳</span>
+            </div>
+          </article>
+        </section>
+
+        <section class="numbers section-wrap" aria-label="A few numbers">
+          <div class="number-card"><strong>06</strong><small>FEATURED GITHUB PROJECTS</small></div>
+          <div class="number-card"><strong>04+</strong><small>LANGUAGES &amp; PLATFORMS</small></div>
+          <div class="number-card"><strong>2027</strong><small>MCA EXPECTED</small></div>
+          <div class="number-card"><strong>IST</strong><small>RANCHI, JHARKHAND, INDIA</small></div>
+          <div class="number-card visitor-counter-card">
+            <div class="visitor-count-display" aria-live="polite" aria-busy="true">
+              <a
+                class="visitor-count-link"
+                href="https://visitorbadge.io/status?path=alan835217-portfolio-live"
+                data-counter-path="alan835217-portfolio-live"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Loading portfolio visitor number"
+              >
+                <span class="visitor-count-prefix">You are the</span>
+                <strong class="visitor-count-value" id="visitor-count-value">…</strong>
+              </a>
+              <span class="visitor-count-unavailable" hidden>VISITOR NUMBER UNAVAILABLE</span>
+            </div>
+            <small>LIVE PAGE-VIEW COUNT · VISITOR BADGE</small>
+          </div>
+        </section>
+
+        <section class="education section-wrap" id="education">
+          <div class="education-copy"><span class="section-index">05 / 06</span><span class="kicker">LEARNING JOURNEY</span><h2>Building a strong<br />foundation<span class="period">.</span></h2><p>Currently pursuing graduate study while exploring software engineering, data, and AI.</p></div>
+          <div class="education-records">
+            <article class="education-detail"><span class="education-icon">✳</span><div><small>2025 — 2027 · EXPECTED</small><h3>Master of Computer Applications (MCA)</h3><p>Birla Institute of Technology, Mesra</p></div></article>
+            <article class="education-detail"><span class="education-icon">⌑</span><div><small>2022 — 2025</small><h3>Bachelor of Computer Applications (BCA)</h3><p>Birla Institute of Technology, Mesra</p></div></article>
+          </div>
+        </section>
+
+        <section class="contact section-wrap" id="contact">
+          <div class="contact-top"><div class="contact-heading-meta"><span class="kicker">LET'S CONNECT</span><span class="section-index">06 / 06</span></div><span class="contact-star">✳</span></div>
+          <h2>Have a project<br />or opportunity<span class="period">?</span></h2>
+          <p>I'm an aspiring Software Engineer interested in practical applications, data analysis, and AI. Reach out and let's talk.</p>
+          <div class="contact-actions">
+            <a class="button button-dark" href="mailto:mahtoparmeshwar321@gmail.com">EMAIL ME <span>↗</span></a>
+            <a class="button contact-phone" href="tel:+919508486856">CALL +91 95084 86856</a>
+          </div>
+          <div class="contact-bottom"><span>RANCHI, JHARKHAND · INDIA</span><a href="https://github.com/Alan835217" target="_blank" rel="noreferrer">GITHUB · ALAN835217 ↗</a></div>
+        </section>
+      </main>
+      <footer class="footer"><span>© 2026 PARMESHWAR KUMAR MAHTO</span><a href="#home">BACK TO THE TOP ↑</a><span>BUILT WITH CARE &amp; CURIOSITY</span></footer>
+    </div>
+
+    <div class="search-overlay" id="search-overlay" hidden>
+      <div class="search-dialog" role="dialog" aria-modal="true" aria-labelledby="search-title">
+        <div class="search-title"><span id="search-title">Quick find</span><button id="close-search" aria-label="Close search">ESC</button></div>
+        <label class="sr-only" for="search-input">Search this portfolio</label>
+        <input id="search-input" type="search" placeholder="Try “projects” or “contact”…" autocomplete="off" />
+        <div class="search-results" id="search-results">
+          <a href="#projects"><span>Projects</span><small>Selected work</small><b>↵</b></a>
+          <a href="#skills"><span>Skills</span><small>Tools of the trade</small><b>↵</b></a>
+          <a href="#education"><span>Education</span><small>Learning journey</small><b>↵</b></a>
+          <a href="#contact"><span>Contact</span><small>Start a conversation</small><b>↵</b></a>
+        </div>
+        <p class="search-hint">TYPE TO FILTER <span>·</span> ESC TO CLOSE</p>
+      </div>
+    </div>
+    <aside class="chat-widget" aria-label="Portfolio assistant">
+      <section class="chat-panel" id="chat-panel" aria-label="Chat with Parmeshwar's portfolio assistant" hidden>
+        <div class="chat-header">
+          <span class="chat-avatar">✳</span>
+          <div><strong>Portfolio assistant</strong><small>Context-aware portfolio answers</small></div>
+          <button class="chat-close" id="chat-close" aria-label="Close chat">×</button>
+        </div>
+        <div class="chat-messages" id="chat-messages" role="log" aria-live="polite" aria-relevant="additions">
+          <p class="chat-message assistant-message">Hi! I can explain Parmeshwar's projects, tech stack, education, and interests. Ask about any project for a quick summary and its links.</p>
+        </div>
+        <div class="chat-suggestions" aria-label="Suggested questions">
+          <button type="button" data-chat-question="Show me the projects">Projects</button>
+          <button type="button" data-chat-question="Recommend a project for privacy">Recommend</button>
+          <button type="button" data-chat-question="What skills and education does Parmeshwar have?">About</button>
+        </div>
+        <form class="chat-form" id="chat-form">
+          <label class="sr-only" for="chat-input">Ask about this portfolio</label>
+          <input id="chat-input" name="question" type="text" maxlength="240" placeholder="Ask me about the portfolio…" autocomplete="off" />
+          <button type="submit" aria-label="Send message">↗</button>
+        </form>
+        <p class="chat-disclaimer">Context-aware portfolio knowledge · no external AI service</p>
+      </section>
+      <button class="chat-launcher" id="chat-launcher" type="button" aria-label="Open Parmeshwar's portfolio assistant" title="Ask Parmeshwar's portfolio assistant" aria-expanded="false" aria-controls="chat-panel">
+        <span class="assistant-avatar-scene" aria-hidden="true">
+          <span class="avatar-aura"></span>
+          <canvas class="assistant-3d-avatar" id="assistant-3d-avatar" aria-hidden="true"></canvas>
+          <svg class="anime-avatar" viewBox="0 0 112 132" role="presentation">
+            <defs>
+              <linearGradient id="hair-shade" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#e1a1a8" />
+                <stop offset=".55" stop-color="#ad647f" />
+                <stop offset="1" stop-color="#633c5a" />
+              </linearGradient>
+              <linearGradient id="hair-glint" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#ffe2cf" />
+                <stop offset="1" stop-color="#d887a0" />
+              </linearGradient>
+              <linearGradient id="skin-shade" x1="0" y1="0" x2=".9" y2="1">
+                <stop offset="0" stop-color="#ffe2c9" />
+                <stop offset="1" stop-color="#eeb79f" />
+              </linearGradient>
+              <linearGradient id="coat-shade" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#91c5ea" />
+                <stop offset="1" stop-color="#5478bd" />
+              </linearGradient>
+            </defs>
+            <ellipse cx="57" cy="124" rx="33" ry="5" fill="#332b4b" opacity=".16" />
+            <path d="M22 124c1-21 11-31 34-32 25-1 35 11 36 32H22Z" fill="url(#coat-shade)" stroke="#332b4b" stroke-width="2.5" />
+            <path d="m43 91 13 14 13-14 8 6-14 22H48L35 97Z" fill="#fff3e8" stroke="#332b4b" stroke-width="2" stroke-linejoin="round" />
+            <path d="M26 50c-7-22 8-41 31-42 24-1 39 15 34 41l-3 31c-2 17-13 28-29 28-17 0-28-13-30-29l-3-29Z" fill="url(#hair-shade)" stroke="#332b4b" stroke-width="2.5" />
+            <path d="M31 49c2-17 12-27 27-27 16 0 25 10 25 27v25c0 16-10 27-25 27-16 0-26-12-26-27l-1-25Z" fill="url(#skin-shade)" stroke="#332b4b" stroke-width="2" />
+            <path d="M30 59c-8-4-10 7-5 13 2 3 4 4 7 3m51-16c8-4 10 7 5 13-2 3-4 4-7 3" fill="url(#skin-shade)" stroke="#332b4b" stroke-width="2" />
+            <path d="M34 82c0 17 10 29 23 29s23-12 23-29" fill="none" stroke="#34588f" stroke-width="6" stroke-linecap="round" />
+            <rect x="28" y="77" width="12" height="22" rx="6" fill="#5b83d4" stroke="#332b4b" stroke-width="2" />
+            <rect x="74" y="77" width="12" height="22" rx="6" fill="#5b83d4" stroke="#332b4b" stroke-width="2" />
+            <path d="M26 54C19 36 27 16 43 9c15-7 35-2 43 11 5 8 6 19 2 30-7-3-11-9-13-18-6 10-18 15-31 16-5 0-11 0-18 6Z" fill="url(#hair-shade)" stroke="#332b4b" stroke-width="2.5" stroke-linejoin="round" />
+            <path d="M34 35c4-13 15-21 29-20 8 1 14 4 18 10-12-4-23 0-30 7-5 5-11 8-19 9" fill="none" stroke="url(#hair-glint)" stroke-width="3" stroke-linecap="round" />
+            <path d="M38 61c4-5 11-6 16-2m8 0c5-4 12-3 16 2" fill="none" stroke="#332b4b" stroke-width="2.4" stroke-linecap="round" />
+            <ellipse cx="47" cy="69" rx="5.2" ry="7" fill="#4776ce" />
+            <ellipse cx="70" cy="69" rx="5.2" ry="7" fill="#4776ce" />
+            <ellipse cx="48.5" cy="66.5" rx="1.8" ry="2.2" fill="#fffdf8" />
+            <ellipse cx="71.5" cy="66.5" rx="1.8" ry="2.2" fill="#fffdf8" />
+            <path d="M55 75c1 2 2 3 4 2" fill="none" stroke="#bd7d73" stroke-width="1.7" stroke-linecap="round" />
+            <path d="M52 83c4 4 10 4 14 0" fill="none" stroke="#a95767" stroke-width="2" stroke-linecap="round" />
+            <ellipse cx="37" cy="79" rx="5" ry="2.5" fill="#e88f91" opacity=".45" />
+            <ellipse cx="79" cy="79" rx="5" ry="2.5" fill="#e88f91" opacity=".45" />
+            <path d="m53 108 4 5 4-5" fill="none" stroke="#fff3e8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="m31 112 5 4m43-4-5 4" stroke="#ffc2a8" stroke-width="2" stroke-linecap="round" />
+          </svg>
+          <span class="assistant-online-dot"></span>
+          <span class="assistant-ai-tag">ASK ME</span>
+        </span>
+      </button>
+    </aside>
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+    <div class="sidebar-scrim" id="sidebar-scrim"></div>
+  </body>
+</html>
